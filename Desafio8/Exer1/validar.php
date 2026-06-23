@@ -2,8 +2,8 @@
 session_start();
 
 
-$usuario = $_POST['usuario'] ?? 'davi12';
-$senha = $_POST['senha'] ?? '1212';
+$usuario = $_POST['usuario'] ?? '';
+$senha = $_POST['senha'] ?? '';
 
 
 if ($usuario === 'admin' && $senha === '1234') {
